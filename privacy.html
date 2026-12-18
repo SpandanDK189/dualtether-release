@@ -98,13 +98,17 @@
         delete your account anytime.
       </p>
 
-      <h2>6. Diagnostic Reports</h2>
+      <h2>6. Crash Reports &amp; Diagnostics</h2>
       <p>
-        When you tap <em>Copy Diagnostic Report</em> in <em>Settings</em>, the app generates a plain-text summary
-        containing only non-sensitive technical metadata (app version, hardware capabilities, transport mode,
-        latency, and active layout mode). It <strong>strictly excludes</strong> pairing tokens, PINs, host IP
-        addresses, PC names, emails, user IDs, and typed text. Nothing is sent automatically; sharing it for
-        support is completely voluntary.
+        In release builds, DualTether uses <strong>Firebase Crashlytics</strong> to collect privacy-safe crash
+        reports (stack traces, app version, OS/platform, and device model) solely to diagnose crashes and
+        improve stability. Crash reports are disabled in debug builds and <strong>strictly exclude</strong>
+        pairing tokens, PINs, host IP addresses, PC names, emails, user IDs, and typed keyboard text.
+      </p>
+      <p>
+        Additionally, when you tap <em>Copy Diagnostic Report</em> in <em>Settings</em>, the app generates a
+        plain-text summary containing only non-sensitive technical metadata. It is never sent automatically;
+        sharing it for support is completely voluntary.
       </p>
 
       <h2>7. Data Retention &amp; Account Deletion</h2>
