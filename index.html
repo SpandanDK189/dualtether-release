@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DualTether — Turn Your Phone Into a PC Controller</title>
+  <meta name="description" content="Ultra-low-latency USB and end-to-end encrypted Wi-Fi game controller, racing &amp; flight sim dashboard, and multi-touch touchpad/keyboard for Windows.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="DualTether logo">
+        <span>DualTether</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#download">Download</a>
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="https://github.com/SpandanDK189/dualtether-release/issues" target="_blank" rel="noopener noreferrer">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="download">
+      <div class="hero-badge">USB &amp; E2E-Encrypted Wi-Fi · v0.9 Beta</div>
+      <h1>Turn Your Phone Into a Pro PC Controller</h1>
+      <p>
+        DualTether turns your Android phone into an ultra-low-latency PS5 DualSense, Xbox controller,
+        racing &amp; flight sim dashboard, and 5-finger touchpad/keyboard for Windows — over USB cable or
+        encrypted local Wi-Fi.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/SpandanDK189/dualtether-release/releases/latest" target="_blank" rel="noopener noreferrer">
+          Download for Windows 10/11
+        </a>
+        <span class="btn btn-disabled" aria-disabled="true">macOS (Coming Soon)</span>
+        <span class="btn btn-disabled" aria-disabled="true">Google Play (Beta Coming Soon)</span>
+        <span class="btn btn-disabled" aria-disabled="true">App Store (Coming Soon)</span>
+      </div>
+      <div class="hero-note">
+        Free local USB &amp; LAN pairing · No cloud relay · Zero ads or data selling
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <h2>Built for Real Gameplay</h2>
+      <p class="section-lead">Everything you need for low-latency gaming, sim rigs, and couch PC control.</p>
+      <div class="grid-2">
+        <article class="card">
+          <h3>USB &amp; E2E-Encrypted Wi-Fi</h3>
+          <p>
+            Plug in via USB ADB for ultra-stable, sub-2ms polling, or pair over local Wi-Fi / Windows Mobile Hotspot
+            with QR/PIN authentication and RFC 8439 ChaCha20 + HMAC-SHA256 encrypted frames.
+          </p>
+        </article>
+        <article class="card">
+          <h3>PS5, Xbox, Racing &amp; Flight Sim Dashboards</h3>
+          <p>
+            Switch between authentic DualSense and Xbox skins with RGB lighting effects, tilt steering wheels,
+            flight yokes, and custom layouts designed on your PC.
+          </p>
+        </article>
+        <article class="card">
+          <h3>3–5 Finger Touchpad &amp; Keyboard</h3>
+          <p>
+            Use portrait or landscape multi-touch gestures, precision cursor control, swipe typing, and dedicated
+            shortcut keys. Full wireless typing requires an explicit opt-in toggle on the Windows host.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Live Telemetry for ETS2, FH6 &amp; GTA V</h3>
+          <p>
+            View live RPM, speed, and gear readouts straight from supported games while your phone delivers
+            responsive haptic rumble feedback synced to in-game events.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="setup">
+      <h2>Quick 3-Step Setup</h2>
+      <p class="section-lead">Get playing in under two minutes with no account required to test locally.</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="step-num">1</div>
+          <h3>Install Windows Host</h3>
+          <p>
+            Download and run the latest DualTether installer from GitHub Releases on Windows 10 or Windows 11.
+          </p>
+        </article>
+        <article class="card">
+          <div class="step-num">2</div>
+          <h3>Install ViGEmBus Driver</h3>
+          <p>
+            DualTether uses the free, open-source <strong>Nefarius ViGEmBus</strong> virtual controller driver
+            so Windows games detect authentic Xbox 360 and DualShock 4 controllers. Follow the 2-step prompt inside
+            the PC app if it is not already installed.
+          </p>
+        </article>
+        <article class="card">
+          <div class="step-num">3</div>
+          <h3>Connect Your Phone</h3>
+          <p>
+            Connect via USB cable with USB debugging enabled, or scan the PC QR code over your home Wi-Fi or
+            Windows Mobile Hotspot to pair securely.
+          </p>
+        </article>
+      </div>
+      <div class="callout">
+        <strong>Security Tip:</strong> Pairing tokens and device identifiers are stored locally inside the
+        Android Keystore (AES-256-GCM) on your phone and Windows DPAPI on your PC. Disconnect or forget any
+        paired host anytime from <em>Settings</em>.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>&copy; 2026 Spandan D. Kotyan. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="https://github.com/SpandanDK189/dualtether-release/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>
+        <a href="mailto:spandankotyan189@gmail.com">spandankotyan189@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

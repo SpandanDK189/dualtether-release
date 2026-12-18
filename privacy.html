@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — DualTether</title>
+  <meta name="description" content="DualTether Privacy Policy covering local USB and encrypted Wi-Fi operation, permissions, storage, and account deletion.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="DualTether logo">
+        <span>DualTether</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" class="active">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete-account.html">Delete Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-page">
+    <h1>Privacy Policy</h1>
+    <div class="doc-meta">
+      Effective Date: December 19, 2026 &middot; Developer: Spandan D. Kotyan &middot; Contact:
+      <a href="mailto:spandankotyan189@gmail.com">spandankotyan189@gmail.com</a>
+    </div>
+
+    <div class="doc-card">
+      <h2>1. Overview</h2>
+      <p>
+        DualTether is designed to run directly between your mobile device and your Windows PC over USB or your
+        local Wi-Fi network. We do <strong>not</strong> sell your personal data, do <strong>not</strong> include
+        third-party advertising SDKs, and do <strong>not</strong> route your controller inputs or keystrokes through
+        cloud servers.
+      </p>
+
+      <h2>2. Data Processing &amp; Transport Security</h2>
+      <ul>
+        <li>
+          <strong>USB Mode:</strong> Controller, sensor, and touchpad inputs travel directly over your USB cable
+          via local loopback (<code>127.0.0.1</code> / ADB reverse forwarding).
+        </li>
+        <li>
+          <strong>Wi-Fi / Hotspot Mode:</strong> After QR or 6-digit PIN authentication, session traffic and
+          issued pairing tokens are protected end-to-end with <strong>RFC 8439 ChaCha20 + HMAC-SHA256</strong>
+          authenticated encryption between your phone and paired PC.
+        </li>
+        <li>
+          <strong>No Keystroke Logging:</strong> Text typed using the remote keyboard mode is forwarded directly
+          to your paired PC and is never stored, analyzed, or uploaded.
+        </li>
+      </ul>
+
+      <h2>3. Device Permissions We Request &amp; Why</h2>
+      <ul>
+        <li>
+          <strong>Camera (<code>CAMERA</code>):</strong> Used strictly on-device to scan the pairing QR code
+          displayed by your Windows PC. Camera frames are never saved or uploaded.
+        </li>
+        <li>
+          <strong>High-Sampling-Rate Motion Sensors (<code>HIGH_SAMPLING_RATE_SENSORS</code>):</strong>
+          Gyroscope and accelerometer readings are used for motion aiming, tilt steering, and flight yoke input,
+          and sent only to your actively paired PC.
+        </li>
+        <li>
+          <strong>Vibration (<code>VIBRATE</code>):</strong> Delivers haptic feedback and in-game rumble effects.
+        </li>
+        <li>
+          <strong>Local Network / Wi-Fi State (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong>
+          Used to discover DualTether hosts on your local Wi-Fi network or Windows Mobile Hotspot.
+        </li>
+        <li>
+          <strong>Wake Lock (<code>WAKE_LOCK</code>):</strong> Prevents the screen from dimming during active
+          gameplay sessions.
+        </li>
+      </ul>
+
+      <h2>4. Local Credential Storage</h2>
+      <p>
+        On Android, pairing tokens, your generated random device identifier, and any saved account session are
+        encrypted locally inside the hardware-backed <strong>Android Keystore (AES-256-GCM)</strong> via
+        <code>SecureVault</code>. Android Auto Backup is disabled (<code>allowBackup="false"</code>) so pairing
+        credentials are not copied to cloud backups. On Windows, trusted device records are encrypted using
+        <strong>Windows DPAPI</strong>.
+      </p>
+
+      <h2>5. Optional Account Sign-In</h2>
+      <p>
+        If you choose to sign in with Google Sign-In (or Apple Sign-In where supported), DualTether receives your
+        basic profile details (display name, email address, and provider account ID) solely to identify your
+        profile and entitlement tier. You can continue using local controller features without signing in or
+        delete your account anytime.
+      </p>
+
+      <h2>6. Diagnostic Reports</h2>
+      <p>
+        When you tap <em>Copy Diagnostic Report</em> in <em>Settings</em>, the app generates a plain-text summary
+        containing only non-sensitive technical metadata (app version, hardware capabilities, transport mode,
+        latency, and active layout mode). It <strong>strictly excludes</strong> pairing tokens, PINs, host IP
+        addresses, PC names, emails, user IDs, and typed text. Nothing is sent automatically; sharing it for
+        support is completely voluntary.
+      </p>
+
+      <h2>7. Data Retention &amp; Account Deletion</h2>
+      <p>
+        You can wipe all local account data, Keystore pairing tokens, and trusted PC records immediately inside
+        the app or request deletion by email. Full instructions are available on our
+        <a href="delete-account.html">Account Deletion page</a>.
+      </p>
+
+      <h2>8. Children&rsquo;s Privacy</h2>
+      <p>
+        DualTether is a general gaming utility and is not directed at children under 13. We do not knowingly
+        collect personal information from children.
+      </p>
+
+      <h2>9. Changes &amp; Contact</h2>
+      <p>
+        If we update this Privacy Policy, we will revise the Effective Date above and publish the updated page
+        here. For privacy questions or requests, email
+        <a href="mailto:spandankotyan189@gmail.com">spandankotyan189@gmail.com</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>&copy; 2026 Spandan D. Kotyan. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="mailto:spandankotyan189@gmail.com">spandankotyan189@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
